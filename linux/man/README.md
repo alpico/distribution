@@ -1,0 +1,104 @@
+# Manual pages of linux.pico
+
+## coreutils
+
+- [arch(1)](arch.1.md) - write the hardware of the machine
+- [b2sum(1)](b2sum.1.md) - See [**md5sum**(1)](md5sum.1.md).
+- [base32(1)](base32.1.md) - See [**base64**(1)](base64.1.md).
+- [base64(1)](base64.1.md) - encode or decode data as text
+- [basename(1)](basename.1.md) - return the last component of a pathname
+- [basenc(1)](basenc.1.md) - encode or decode data in one of several encodings
+- [cat(1)](cat.1.md) - concatenate and print files
+- [chgrp(1)](chgrp.1.md) - change the group of files
+- [chmod(1)](chmod.1.md) - change the mode of files
+- [chown(1)](chown.1.md) - change the owner and the group of files
+- [chroot(1)](chroot.1.md) - run a command in another root directory
+- [cksum(1)](cksum.1.md) - write the checksums and sizes of files
+- [comm(1)](comm.1.md) - compare two sorted files line by line
+- [cp(1)](cp.1.md) - copy files and directories
+- [csplit(1)](csplit.1.md) - split a file at lines given by context
+- [cut(1)](cut.1.md) - write parts of each line
+- [date(1)](date.1.md) - write or set the date and the time
+- [dd(1)](dd.1.md) - copy a file in blocks
+- [df(1)](df.1.md) - show the free space of file systems
+- [dir(1)](dir.1.md) - See [**ls**(1)](ls.1.md).
+- [dirname(1)](dirname.1.md) - return the directory part of a pathname
+- [du(1)](du.1.md) - estimate the space that files use
+- [echo(1)](echo.1.md) - write arguments to standard output
+- [env(1)](env.1.md) - run a command in a changed environment, or write the environment
+- [expand(1)](expand.1.md) - turn tabs into spaces
+- [expr(1)](expr.1.md) - evaluate an expression
+- [factor(1)](factor.1.md) - write the prime factors of numbers
+- [false(1)](false.1.md) - See [**true**(1)](true.1.md).
+- [fmt(1)](fmt.1.md) - fill the lines of paragraphs
+- [fold(1)](fold.1.md) - break long lines
+- [groups(1)](groups.1.md) - write the groups of the process or of users
+- [head(1)](head.1.md) - copy the first part of files
+- [hostid(1)](hostid.1.md) - write the identifier of the host
+- [id(1)](id.1.md) - write the IDs of a user
+- [install(1)](install.1.md) - copy files and set their attributes
+- [join(1)](join.1.md) - join the lines of two sorted files on a field
+- [link(1)](link.1.md) - make a hard link to a file
+- [ln(1)](ln.1.md) - make links to files
+- [logname(1)](logname.1.md) - write the login name of the user
+- [ls(1)](ls.1.md) - list directories and files
+- [md5sum(1)](md5sum.1.md) - write the hashes of files
+- [mkdir(1)](mkdir.1.md) - make directories
+- [mkfifo(1)](mkfifo.1.md) - make FIFOs
+- [mknod(1)](mknod.1.md) - make special files
+- [mktemp(1)](mktemp.1.md) - make a temporary file or directory
+- [mv(1)](mv.1.md) - move or rename files
+- [nice(1)](nice.1.md) - run a command with a different nice value
+- [nl(1)](nl.1.md) - number the lines of files
+- [nohup(1)](nohup.1.md) - run a command that keeps running after a hangup
+- [nproc(1)](nproc.1.md) - write the number of processors
+- [numfmt(1)](numfmt.1.md) - convert numbers to and from units like K, M or Gi
+- [od(1)](od.1.md) - dump files in octal and other formats
+- [paste(1)](paste.1.md) - join the lines of files
+- [pathchk(1)](pathchk.1.md) - check whether file names are valid and portable
+- [pinky(1)](pinky.1.md) - a lightweight finger: show the users that are logged in
+- [pr(1)](pr.1.md) - paginate files for printing
+- [printenv(1)](printenv.1.md) - write the environment or the values of variables
+- [printf(1)](printf.1.md) - write arguments in a format
+- [ptx(1)](ptx.1.md) - write a permuted index
+- [pwd(1)](pwd.1.md) - write the pathname of the working directory
+- [readlink(1)](readlink.1.md) - write the target of a symbolic link
+- [realpath(1)](realpath.1.md) - write the absolute name of a file
+- [rm(1)](rm.1.md) - remove files and directories
+- [rmdir(1)](rmdir.1.md) - remove empty directories
+- [seq(1)](seq.1.md) - write a sequence of numbers
+- [sha1sum(1)](sha1sum.1.md) - See [**md5sum**(1)](md5sum.1.md).
+- [sha224sum(1)](sha224sum.1.md) - See [**md5sum**(1)](md5sum.1.md).
+- [sha256sum(1)](sha256sum.1.md) - See [**md5sum**(1)](md5sum.1.md).
+- [sha384sum(1)](sha384sum.1.md) - See [**md5sum**(1)](md5sum.1.md).
+- [sha512sum(1)](sha512sum.1.md) - See [**md5sum**(1)](md5sum.1.md).
+- [shred(1)](shred.1.md) - overwrite files to hide their content
+- [shuf(1)](shuf.1.md) - write lines in a random order
+- [sleep(1)](sleep.1.md) - suspend execution for an interval
+- [sort(1)](sort.1.md) - sort, merge or check the lines of files
+- [split(1)](split.1.md) - split a file into pieces
+- [stat(1)](stat.1.md) - show the status of files or of file systems
+- [stty(1)](stty.1.md) - write or change the settings of a terminal
+- [sum(1)](sum.1.md) - write 16-bit checksums and block counts of files
+- [sync(1)](sync.1.md) - write the caches of files to the disks
+- [tac(1)](tac.1.md) - write files with their lines in reverse order
+- [tail(1)](tail.1.md) - write the end of files
+- [tee(1)](tee.1.md) - copy the standard input to the standard output and to files
+- [test(1)](test.1.md) - check files, strings and integers
+- [timeout(1)](timeout.1.md) - run a command with a time limit
+- [touch(1)](touch.1.md) - change the times of files
+- [tr(1)](tr.1.md) - translate, delete or squeeze characters
+- [true(1)](true.1.md) - return a true or a false value
+- [truncate(1)](truncate.1.md) - set the size of files
+- [tsort(1)](tsort.1.md) - sort items in the order of their pairs
+- [tty(1)](tty.1.md) - write the name of the terminal
+- [uname(1)](uname.1.md) - write information about the system
+- [unexpand(1)](unexpand.1.md) - turn spaces into tabs
+- [uniq(1)](uniq.1.md) - write the lines of a file without repeated ones
+- [unlink(1)](unlink.1.md) - remove a name of a file
+- [users(1)](users.1.md) - write the names of the users that are logged in
+- [vdir(1)](vdir.1.md) - See [**ls**(1)](ls.1.md).
+- [wc(1)](wc.1.md) - count the lines, words and bytes of files
+- [who(1)](who.1.md) - show who is logged in
+- [whoami(1)](whoami.1.md) - write the name of the effective user
+- [yes(1)](yes.1.md) - write a line again and again
