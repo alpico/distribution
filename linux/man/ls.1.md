@@ -240,7 +240,9 @@ ends the options.
   A UTF-8 locale prints the characters of UTF-8 as they are.
 
 - **TZ**\
-  The time zone of the long format.
+  The time zone of the long format, which is sent to the service of time zones
+  **tzd**(1).
+  Without it, the zone is the one of the service.
 
 ## EXIT STATUS
 

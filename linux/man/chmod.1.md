@@ -182,7 +182,7 @@ Compared with GNU
 [**chgrp**(1)](chgrp.1.md),
 [**chown**(1)](chown.1.md),
 [**ls**(1)](ls.1.md),
-**umask**(1),
+**sh**(1),
 **chmod**(2)
 
 The Open Group Base Specifications Issue 8, IEEE Std 1003.1-2024, the

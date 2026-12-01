@@ -45,6 +45,17 @@ An argument of
 **--**
 ends the options.
 
+## ENVIRONMENT
+
+- **PATH**\
+  The directories of the new root that are searched for the
+  *command*.
+
+- **SHELL**\
+  The shell that runs without a command, or
+  */bin/sh*
+  if it is not set.
+
 ## EXIT STATUS
 
 - **125**\
@@ -129,6 +140,6 @@ Compared with GNU
 
 ## SEE ALSO
 
-**chroot**(2),
 **setpriv**(1),
-**unshare**(1)
+**unshare**(1),
+**chroot**(2)

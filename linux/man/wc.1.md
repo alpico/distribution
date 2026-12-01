@@ -64,6 +64,10 @@ With options, it writes only what they select.
   The length of the longest line, where a tab goes to the next multiple of 8 and
   a backspace goes one back.
 
+An argument of
+**--**
+ends the options.
+
 ## ENVIRONMENT
 
 - **LC_ALL**, **LC_CTYPE**, **LANG**\

@@ -207,7 +207,7 @@ Compared with GNU
 ## SEE ALSO
 
 [**du**(1)](du.1.md),
-**mount**(8),
+**mount**(1),
 **statfs**(2)
 
 The Open Group Base Specifications Issue 8, IEEE Std 1003.1-2024, the

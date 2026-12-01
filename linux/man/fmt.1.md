@@ -11,6 +11,7 @@ fmt - fill the lines of paragraphs
 \[**-w**
 *width* | <b>-</b>*width*\]
 \[**-g** *goal*\]
+\[**-p** *prefix*\]
 \[*file* ...\]
 
 ## DESCRIPTION
@@ -44,6 +45,15 @@ The spaces between the words stay as they are, and a tab becomes a space.
   Bring the lines close to
   *goal*
   columns.
+
+- **-p** *prefix*\
+  Fill only the lines that start with the
+  *prefix*,
+  maybe behind blanks, and put it in front of the new lines.
+  The other lines are copied, and end a paragraph like empty ones.
+  Blanks around the
+  *prefix*
+  do not count.
 
 - **-c**\
   The first line of a paragraph may have another indentation than the others.
@@ -92,7 +102,7 @@ fmt -w 72 letter.txt
 Fill the comment of a program, run from an editor:
 
 ```
-fmt -w 60
+fmt -w 60 -p //
 ```
 
 ## COMPATIBILITY
@@ -116,9 +126,7 @@ Compared with GNU
 
 - GNU
   **fmt**
-  also has
-  **-p**
-  for the lines with a prefix, the long forms like
+  also has the long forms like
   **--width**,
   **--help**
   and

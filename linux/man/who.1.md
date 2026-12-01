@@ -117,6 +117,13 @@ An argument of
 **--**
 ends the options.
 
+## ENVIRONMENT
+
+- **TZ**\
+  The time zone of the local times, which is sent to the service of time zones
+  **tzd**(1).
+  Without it, the zone is the one of the service.
+
 ## EXIT STATUS
 
 - **0**\
@@ -184,6 +191,7 @@ Compared with GNU
 
 ## SEE ALSO
 
+[**pinky**(1)](pinky.1.md),
 [**users**(1)](users.1.md),
 **w**(1),
 **utmp**(5)

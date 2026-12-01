@@ -214,7 +214,9 @@ ends the options.
 ## ENVIRONMENT
 
 - **TZ**\
-  The time zone of the dates.
+  The time zone of the dates, which is sent to the service of time zones
+  **tzd**(1).
+  Without it, the zone is the one of the service.
 
 ## EXIT STATUS
 
@@ -291,6 +293,13 @@ Compared with GNU
   *ext2/ext3*
   and
   *msdos*.
+
+- A directory that is bound to another place of the same file system is its own
+  mount point for
+  **%m**,
+  where GNU
+  **stat**
+  writes the mount point of the file system around it.
 
 - GNU
   **stat**

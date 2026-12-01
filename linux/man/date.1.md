@@ -349,9 +349,9 @@ Compared with GNU
 
 ## SEE ALSO
 
-**strftime**(3),
 [**touch**(1)](touch.1.md),
-**tzd**(1)
+**tzd**(1),
+**strftime**(3)
 
 The Open Group Base Specifications Issue 8, IEEE Std 1003.1-2024, the
 **date**

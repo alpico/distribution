@@ -25,6 +25,10 @@ points to, when it is the same terminal.
   Write nothing; only the exit status tells whether the standard input is a
   terminal.
 
+An argument of
+**--**
+ends the options.
+
 ## EXIT STATUS
 
 - **0**\

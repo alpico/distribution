@@ -99,6 +99,7 @@ Compared with GNU
 
 [**id**(1)](id.1.md),
 [**who**(1)](who.1.md),
+[**whoami**(1)](whoami.1.md),
 **getlogin**(3)
 
 The Open Group Base Specifications Issue 8, IEEE Std 1003.1-2024, the

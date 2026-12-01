@@ -38,6 +38,10 @@ its own.
 
 If both are given, the last one counts.
 
+An argument of
+**--**
+ends the options.
+
 ## ENVIRONMENT
 
 - **PWD**\
@@ -124,7 +128,6 @@ built in.
 
 ## SEE ALSO
 
-**cd**(1),
 **sh**(1),
 **getcwd**(3)
 

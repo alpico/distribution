@@ -200,6 +200,11 @@ The options have the long forms of GNU as well:
 and
 **--file**.
 
+## ENVIRONMENT
+
+- **COLUMNS**\
+  The width of the lines, if the standard output is not a terminal with a width.
+
 ## EXIT STATUS
 
 - **0**\

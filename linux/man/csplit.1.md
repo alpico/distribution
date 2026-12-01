@@ -186,6 +186,12 @@ Compared with GNU
 
 - The pieces, the sizes and the exit status are the same.
 
+- An invalid
+  *format*
+  is an error here also when a later
+  **-b**
+  replaces it.
+
 - GNU
   **csplit**
   keeps the pieces when the sizes cannot be written.

@@ -2,19 +2,13 @@
 
 ## NAME
 
-md5sum, md4sum, sha1sum, sha224sum, sha256sum, sha384sum, sha512sum, sha3sum,
-b2sum - write the hashes of files
+md5sum, sha1sum, sha224sum, sha256sum, sha384sum, sha512sum, b2sum -
+write the hashes of files
 
 ## SYNOPSIS
 
 **md5sum**
 \[**-btz**\]
-\[**--tag**\]
-\[*file* ...\]
-
-**sha3sum**
-\[**-btz**\]
-\[**-a** *bits*\]
 \[**--tag**\]
 \[*file* ...\]
 
@@ -35,8 +29,6 @@ of
 the hash in hex, two spaces and the name.
 **md5sum**
 takes MD5,
-**md4sum**
-MD4,
 **sha1sum**
 SHA-1,
 **sha224sum**,
@@ -44,11 +36,7 @@ SHA-1,
 **sha384sum**
 and
 **sha512sum**
-the SHA-2 hashes of these lengths,
-**sha3sum**
-SHA3-224 or the SHA-3 hash of
-**-a**,
-and
+the SHA-2 hashes of these lengths, and
 **b2sum**
 BLAKE2b.
 
@@ -86,17 +74,6 @@ MD5 (notes.txt) = b1946ac92492d2347c6235b4d2611184
   **b2sum**:
   the length of the hash, a multiple of 8 up to 512, which is also the length
   of 0.
-
-- **-a** *bits*\
-  Only for
-  **sha3sum**:
-  the length of the hash, 224, 256, 384 or 512, and 0 for 224.
-  **-l**
-  is the same.
-  With
-  **--tag**
-  the name of the hash has the length, like
-  **SHA3-256**.
 
 An argument of
 **--**
@@ -168,21 +145,6 @@ Compared with GNU Coreutils 9.7:
   and
   **--version**.
 
-- GNU has no
-  **sha3sum**.
-  The one of busybox checks a list with
-  **-c**,
-  also with
-  **-s**
-  and
-  **-w**,
-  and has neither
-  **-b**,
-  **-t**,
-  **-z**
-  nor
-  **--tag**.
-
 - The diagnostics have the form described above instead of the
   *md5sum: missing: No such file or directory*
   form of GNU.
@@ -190,4 +152,5 @@ Compared with GNU Coreutils 9.7:
 ## SEE ALSO
 
 [**cksum**(1)](cksum.1.md),
+**sha3sum**(1),
 [**sum**(1)](sum.1.md)

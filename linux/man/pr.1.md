@@ -190,8 +190,10 @@ ends the options.
 ## ENVIRONMENT
 
 - **TZ**\
-  The time zone of the time in the header, which the service of time zones
-  tells.
+  The time zone of the time in the header, which is sent to the service of time
+  zones
+  **tzd**(1).
+  Without it, the zone is the one of the service.
 
 ## EXIT STATUS
 

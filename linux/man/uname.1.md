@@ -56,6 +56,10 @@ given in.
   and
   **-i**.
 
+An argument of
+**--**
+ends the options.
+
 ## EXIT STATUS
 
 - **0**\

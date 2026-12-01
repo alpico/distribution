@@ -15,8 +15,11 @@ join - join the lines of two sorted files on a field
 \[**-e** *string*\]
 \[**-o** *list*\]
 \[**-t** *char*\]
+\[**-j** *field*\]
 \[**-1** *field*\]
 \[**-2** *field*\]
+\[**--header**\]
+\[**--check-order**|**--nocheck-order**\]
 *file1*
 *file2*
 
